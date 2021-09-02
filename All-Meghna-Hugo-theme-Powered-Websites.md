@@ -11,3 +11,9 @@
 - https://cloud-fundis.co.za
 - https://www.cocoon-arolla.com
 - https://www.plurisante202.fr
+- https://cyphercore.io/
+- https://energieberatung-heinen.de/
+- https://hithergreenit.com/
+- https://jorgepadilla.es/
+- https://liqo.io/
+- https://ligeet.com/

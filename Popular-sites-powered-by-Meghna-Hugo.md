@@ -1,4 +1,3 @@
-## ⚙️ Meghna Hugo theme Powered Websites
 - https://thetechbattalion.com/
 - https://adaptechgroup.com/
 - https://adenuz.com/

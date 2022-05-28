@@ -17,4 +17,4 @@
 - https://liqo.io/
 - https://ligeet.com/
 - https://www.lyaaaaagames.com/
-- https://www.lyaaaaagames.com/fr/
+- https://dk-hundetraining.de/
